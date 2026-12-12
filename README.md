@@ -2,37 +2,26 @@
 
 ## Hi, this is Essenpphire!\~ (～￣▽￣)～
 ### 🐟 Self Introduction
-A fresh but growing game client programmer and a normal tech lover, currently working on:
-- 🤖 Godot client developing and **GAMEJAM**
-- 💡 Simple embedded exploration
-- 📖 Study some open-source projects
-- 🐧 Mess around with GNU/Linux
-- 💻 Other technical trifles
+A 50% neet-cum-degenerated-weeb and a 50% daydreamer, kinda denpa-type. Interested in game dev, embedded and open source software.
 
-### 🛠️ Tech Stack
+Most of the time, I feel uncertain about the future, yet now, I trust that I'm on right way.
+
+<!--### 🛠️ Tech Stack
 <!--
 - **Game**: Godot, C#, GDScript
 - **Embedded**: STM32, ESP32, Arduino, C
 - **Front-end**: React.js, Typescript
 - **Back-end**: Node.js
 - **Tools**: Git, VSCode
+[![My Skills](https://skillicons.dev/icons?i=cpp,py,js,godot,cs)](https://skillicons.dev)
 -->
-[![My Skills](https://skillicons.dev/icons?i=github,git,cpp,py,js,nodejs,react,vite,godot,cs,arduino)](https://skillicons.dev)
 
 ### 📫 Find Me
 - [![Bilibili@朝柳1385](https://img.shields.io/badge/Bilibili@朝柳1385-blue?style=for-the-badge&logo=bilibili&logoColor=white)](https://space.bilibili.com/491475707)
 
-- [![@Essenpphire258](https://img.shields.io/badge/@Essenpphire258-gray?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Essenpphire258)
-
-- [![Essenpphire258@gmail.com](https://img.shields.io/badge/Essenpphire258@gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Essenpphire258@gmail.com)
-
-- Personal blog: ~~Maybe one day will be constructed~~
+<!--- Personal blog: ~~Maybe one day will be constructed~~-->
 
 ### About Me
-A 50% neet-cum-degenerated-weeb and a 50% daydreamer, kinda denpa-type.
-
-Most of the time, I feel uncertain about the future, yet now, I trust that I'm on right way.
-
 > 🧊 **Cirno fumo 4 ever ~ ᗜˬᗜ** 🧊
 
 ```plain                                                                                                            

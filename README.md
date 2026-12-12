@@ -1,4 +1,4 @@
-![grs](./profile/stats.svg)
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=Essenpphire&show_icons=true&theme=tokyonight&rank_icon=github)](https://github.com/stats-organization/github-stats-extended)
 
 ## Hi, this is Essenpphire!\~ (～￣▽￣)～
 ### 🐟 Self Introduction

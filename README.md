@@ -17,7 +17,7 @@ Most of the time, I feel uncertain about the future, yet now, I trust that I'm o
 
 ### 📫 Find Me
 - [![Bilibili@朝柳1385](https://img.shields.io/badge/Bilibili@朝柳1385-blue?style=for-the-badge&logo=bilibili&logoColor=white)](https://space.bilibili.com/491475707)
-- [![My Blog](https://img.shields.io/badge/My%20Blog-purple?style=for-the-badge&logo=refinedgithub&logoColor=white)]([https://space.bilibili.com/491475707](http://essenpphire.github.io/))
+- [![My Blog](https://img.shields.io/badge/My%20Blog-purple?style=for-the-badge&logo=refinedgithub&logoColor=white)](https://essenpphire.github.io/)
 <!--- Personal blog: ~~Maybe one day will be constructed~~-->
 
 ### 💻 My works

@@ -1,5 +1,4 @@
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=Essenpphire&show_icons=true&theme=tokyonight&rank_icon=github)](https://github.com/stats-organization/github-stats-extended)
-
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=Essenpphire&show_icons=true&theme=tokyonight&rank_icon=github)]
 ## Hi, this is Essenpphire!\~ (～￣▽￣)～
 ### 🐟 Self Introduction
 A 50% neet-cum-degenerated-weeb and a 50% daydreamer, kinda denpa-type. Interested in game dev, embedded and open source software.
@@ -18,12 +17,18 @@ Most of the time, I feel uncertain about the future, yet now, I trust that I'm o
 
 ### 📫 Find Me
 - [![Bilibili@朝柳1385](https://img.shields.io/badge/Bilibili@朝柳1385-blue?style=for-the-badge&logo=bilibili&logoColor=white)](https://space.bilibili.com/491475707)
-
+- [![My Blog](https://img.shields.io/badge/My%20Blog-purple?style=for-the-badge&logo=refinedgithub&logoColor=white)]([https://space.bilibili.com/491475707](http://essenpphire.github.io/))
 <!--- Personal blog: ~~Maybe one day will be constructed~~-->
 
-### About Me
-> 🧊 **Cirno fumo 4 ever ~ ᗜˬᗜ** 🧊
+### 💻 My works
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=Essenpphire&repo=Echo-Game-Studio-Infinite-Group%2Fspotlight-2026&description_lines_count=1&theme=tokyonight)](https://github.com/Echo-Game-Studio-Infinite-Group/spotlight-2026)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=Essenpphire&repo=Essenpphire%2Fgodot-bon-voyage&show_owner=true&description_lines_count=1&theme=tokyonight)](https://github.com/Essenpphire/godot-bon-voyage)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=Essenpphire&repo=Essenpphire%2Fgodot-shards-of-me&show_owner=true&description_lines_count=1&theme=tokyonight)](https://github.com/Essenpphire/godot-shards-of-me)
+<br/><br/>
+And a locomotion system based on Reinforced Learning(in progress).
 
+
+### 🧊 **Cirno fumo 4 ever ~ ᗜˬᗜ** 🧊
 ```plain                                                                                                            
                      .--::==========::--.                                      ..--::=========:::-..                    
                  *bbbbb⑨⑨⑨⑨⑨⑨⑨⑨⑨⑨⑨⑨⑨⑨⑨⑨bbbb⑨⑨%#+=-                    .-=+#%⑨⑨bbbb⑨⑨⑨⑨⑨⑨⑨⑨⑨⑨⑨⑨⑨⑨⑨⑨bbb⑨⑨:                

@@ -1,19 +1,11 @@
 [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=Essenpphire&show_icons=true&theme=tokyonight&rank_icon=github)]
 ## Hi, this is Essenpphire!\~ (～￣▽￣)～
 ### 🐟 Self Introduction
-A 50% neet-cum-degenerated-weeb and a 50% daydreamer, kinda denpa-type. Interested in game dev, embedded and open source software.
+A second-year CS student, typical science geek. In my spare time I play games, listen to music, watch anime and read novels, and occasionally draw a bit.
 
-Most of the time, I feel uncertain about the future, yet now, I trust that I'm on right way.
+A game developer out of pure interest (￣∇￣). My dream is to become a client lead programmer → game producer. Mainly use Godot and Unity, and I'm learning UE. I help run [Echo Game Studio](https://dutgamer.com/), a game dev club, with seniors and fellow enthusiasts. Also interested in frontend, algorithms, and embedded systems.
 
-<!--### 🛠️ Tech Stack
-<!--
-- **Game**: Godot, C#, GDScript
-- **Embedded**: STM32, ESP32, Arduino, C
-- **Front-end**: React.js, Typescript
-- **Back-end**: Node.js
-- **Tools**: Git, VSCode
-[![My Skills](https://skillicons.dev/icons?i=cpp,py,js,godot,cs)](https://skillicons.dev)
--->
+Sometimes I feel lost about the future, but I firmly believe I'm on the right path.
 
 ### 📫 Find Me
 - [![Bilibili@朝柳1385](https://img.shields.io/badge/Bilibili@朝柳1385-blue?style=for-the-badge&logo=bilibili&logoColor=white)](https://space.bilibili.com/491475707)
